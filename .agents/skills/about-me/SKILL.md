@@ -16,7 +16,7 @@ Goal: give the agent (Claude Code, Codex or Antigravity) deep, permanent context
 | `brand/about_me/competitors.md` | Channels to track for `outlier-pulse` and `breakout-detector` (name, handle, why, long or short) |
 
 ## Process
-1. Read what already exists first (`CLAUDE.md`, `AGENTS.md`, the files above, `brand/design.md`). Never ask something the repo already answers. Show what you already know and ask them to correct it.
+1. Read what already exists first (`CLAUDE.md`, `AGENTS.md`, the files above). Never ask something the repo already answers. Show what you already know and ask them to correct it.
 2. Interview **one question at a time**, with your best guess as the first answer option (AskUserQuestion in Claude Code; in Codex or Antigravity, a short numbered list of options), 10 to 15 questions in total. Cover: who they are, goals (numbers and dates), current status, struggles, audience (one ideal viewer), how they want the agent to work, how they talk (ask for 2-3 of their own old scripts or captions to learn the voice), competitors to track.
 3. Use their exact words where possible. Mark guesses `(unconfirmed)`.
 4. Write the files, each under ~60 lines, plain bullets, dated at the top.

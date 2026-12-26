@@ -29,3 +29,20 @@ sfx/          your own sound effects: click, whoosh, pop, ding, typing
 
 ## Tools
 - Run scripts with `python` (on Windows not `python3`). FFmpeg and Node.js must be installed.
+# Video Editing Style Guide
+
+## Style A: Stuff Made Here (Explainer / Maker)
+- **Pacing:** Remove all silences > 0.35s from A-roll. Cut talking heads every 3–6s; build montages every 1–2s.
+- **Zooms:** Apply a 15% digital punch-in (scale=1.15) on punchlines and key emphasis phrases.
+- **Text:** Bold all-caps sans-serif (Impact/Montserrat Black), white text inside solid black boxes.
+- **Audio:** Duck background music to -18 dB under speech; drop music to silence for 1–2s on dry jokes. Attach a whoosh/pop SFX from `sfx/` to every text overlay.
+
+## Style B: L&L (Cinematic Outdoor Vlog)
+- **Pacing:** Keep vlog takes natural (15–45s); cut B-roll montages to music beats (1–3s). Use 0.5s fade-to-black between chapters.
+- **Framing & Color:** Apply 2.35:1 black letterbox bars during B-roll montages; keep 16:9 for talking segments. Desaturate greens slightly and warm highlights.
+- **Text:** Minimalist serif font, black text on yellow highlight bar for titles only.
+- **Audio:** Continuous music bed with natural ambient audio blended underneath; no cartoon SFX.
+
+## Execution Rules
+- Always inspect footage metadata with `ffprobe` before generating scripts.
+- Output non-destructive edits (Python/FFmpeg scripts or OTIO/XML timelines) and never overwrite files in `raw/`.
