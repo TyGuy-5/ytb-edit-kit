@@ -2,6 +2,9 @@
 
 The coding agent edits the creator's videos in code, in their own style. This file loads automatically for Codex.
 
+## Brand Rule
+- **Read `brand/design.md` and `brand/design.json` before any visual, thumbnail, or edit.**
+
 ## First run
 If `brand/design.md` doesn't exist, look for a brand the creator already made elsewhere in the project and import it (see `design-system`). Found nothing? Suggest `design-system` before the first edit (and `about-me` first if `brand/about_me/` is empty). If the creator says no, the edit uses the kit's neutral default look.
 
