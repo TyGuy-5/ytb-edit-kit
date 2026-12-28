@@ -33,3 +33,6 @@ Cinematic, nostalgic, immersive outdoor documentary (Blending Stuff Made Here ti
 - More than one animated element entering simultaneously.
 - Paraphrased captions (always use exact script words).
 - Taskbars, browser chrome, or tool pop-ups in screen recordings.
+
+## Dated Edit Notes
+- **2026-12-27 (Philmont Feature):** Use **mostly Style B (L&L)**: natural handheld takes (15–45s), B-roll montages framed with **2.35:1 black letterbox bars** (full 16:9 for talking/dialogue segments), slightly desaturated greens + warm golden highlights, **0.5s fade-to-black** between chapters, minimalist serif titles (**Georgia**) in black text on a yellow highlight bar (titles only), continuous on-trail ambient audio ready for a music bed drop-in later, and **no cartoon SFX**. Deliver ~30–45 min full feature across all trek days (June 20 – July 3, 2023), rendered at **1080p MP4** into `/Volumes/LaCie/HIGHSCHOOL/Media/Videos/Go Pro/MP.4/philmont render/` alongside non-destructive Python/FFmpeg scripts and HyperFrames project files.
